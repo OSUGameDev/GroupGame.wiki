@@ -12,8 +12,8 @@ The game should allow the player to destruct some object in the environment, suc
 ----------------------
 # 2. Gameplay
 ## 2.1. Shooting
-    2.1.1. Bullet bouncing
-    2.1.2. Laser
+### 2.1.1. Bullet bouncing
+### 2.1.2. Laser
 ## 2.2. Melee 
 ## 2.3. Vehicle
 
