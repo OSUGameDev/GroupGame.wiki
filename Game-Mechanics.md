@@ -12,17 +12,20 @@ The game should provide some construction abilities to the player to allow them 
 
 ----------------------
 # 2. Gameplay
-## 2.1. Shooting
+## 2.1. Shooting (N/A)
 ### 2.1.1. Bullet bouncing
 ### 2.1.2. Laser
-## 2.2. Melee 
-## 2.3. Vehicle
+## 2.2. Melee (N/A)
+## 2.3. Vehicle (N/A)
 
 ----------------------
 # 3. Game system
 ## 3.1. AI
 ## 3.2. Character Archetypes
-## 3.3. Health    (Michael)
+## 3.3. Health (Michael)
+The game should have a system to manage the player's health, the system should also provide a basic UI to the player in order to tell them the current health state.
+
+The game should also provide a damage system along with the health system to give the game some basic difficulties.
 
 ----------------------
 # 4. Others
