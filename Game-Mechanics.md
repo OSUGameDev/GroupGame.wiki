@@ -1,6 +1,5 @@
 # 1. World
 ## 1.1. Big levels
-Assignee:
 
 Comparing to a real open-world game scene, our current design was called a "Big Levels".
 
