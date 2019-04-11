@@ -6,6 +6,7 @@ World
 Gameplay
 * Shooting
     * Bullet bouncing
+    * Laser
 * Melee 
 * Vehicle
 ----------------------
@@ -16,3 +17,4 @@ Game system
 ----------------------
 Others
 * Visual Filter
+* Camera Control
