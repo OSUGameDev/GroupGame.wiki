@@ -12,6 +12,7 @@ Gameplay
 Game system
 * AI
 * Character Archetypes
+* Health    (Michael Wang)
 ----------------------
 Others
 * Visual Filter
