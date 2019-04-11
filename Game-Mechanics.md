@@ -5,7 +5,7 @@ World
 
 Gameplay
 * Shooting
-* * s
+    * Bullet bouncing
 * Melee 
 * Vehicle
 
