@@ -1,5 +1,5 @@
 World
-* Big levels / Big world
+* Big levels
 * Destruction environment    (Chris)
 * Construction environment
 ----------------------
