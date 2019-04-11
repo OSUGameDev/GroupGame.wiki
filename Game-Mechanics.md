@@ -1,3 +1,12 @@
+This page contains all the current design for the game mechanics, everyone was welcome to provide their new ideas or suggestions on the current design.
+
+Feel free to edit the page, but please follow the structure.
+
+Also, if you want to start working on a specific part that no one took, please assign yourself after the title of that part following the format "Title (Name)".
+
+If someone already worked on a part and you want to join them, please contact them through the Discord channel first, just tell them you will also work on the same part.
+
+-----------------------
 # 1. World
 ## 1.1. Big levels (N/A)
 Comparing to a real open-world game scene, our current design was called a "Big Levels".
