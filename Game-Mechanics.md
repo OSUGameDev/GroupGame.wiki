@@ -22,10 +22,18 @@ The game should provide some construction abilities to the player to allow them 
 ----------------------
 # 2. Gameplay
 ## 2.1. Shooting (N/A)
+The game should have a weapon system that could allow the player to use the ranged weapon to contact the enemy or interact with the environment.
+
+The system could include projectile, explosive, or even laser weapons.
+
 ### 2.1.1. Bullet bouncing
-### 2.1.2. Laser
+The current design of the shooting system includes the bullet bouncing mechanism, which means when the player aiming at a non-character target, then actual fire trace might include one or multiple bounces from the contact surface.
+ 
 ## 2.2. Melee (N/A)
+The weapon system should also allow the user to make a melee attack, the attack could be made from any kind of weapon. (This part is unclear).
+
 ## 2.3. Vehicle (N/A)
+The current design of the game includes a vehicle system which allows the player to interact and use a vehicle for multiple purposes, such as transportation or contact with the enemy.
 
 ----------------------
 # 3. Game system
