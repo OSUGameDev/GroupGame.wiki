@@ -37,7 +37,8 @@ The current design of the game includes a vehicle system which allows the player
 
 ----------------------
 # 3. Game system
-## 3.1. AI
+## 3.1. AI (Zachary M)
+AI should act intelligent enough to aim at the player with their gun, but should have varying accuracy based on difficulty. Movement can vary from strafing the player while shooting in harder difficulties, to moving away from the player and stopping to shoot in easier difficulties. The AI should recognize obstacles and hazards such as cliffs and avoid them.
 ## 3.2. Character Archetypes
 ## 3.3. Health (Michael)
 The game should have a system to manage the player's health, the system should also provide a basic UI to the player in order to tell them the current health state.
