@@ -33,6 +33,8 @@ The current design of the shooting system includes the bullet bouncing mechanism
 The basic laser weapon.
 
 ### 2.1.3. Projectile Weapon
+
+### 2.1.4. Explosive Weapon (Michael)
  
 ## 2.2. Melee (N/A)
 The weapon system should also allow the user to make a melee attack, the attack could be made from any kind of weapon. (This part is unclear).
